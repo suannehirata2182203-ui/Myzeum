@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    
+    <!-- Homepage -->
+    <url>
+        <loc>https://www.example.com/</loc>
+        <lastmod>2024-01-15</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/"/>
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1525625293386-3f8f99389edd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80</image:loc>
+            <image:title>Museums Singapore</image:title>
+        </image:image>
+    </url>
+    
+    <!-- Museum 1 -->
+    <url>
+        <loc>https://www.example.com/museum1.html</loc>
+        <lastmod>2024-01-15</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/museum1.html"/>
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80</image:loc>
+            <image:title>National Museum of Singapore</image:title>
+        </image:image>
+    </url>
+    
+    <!-- Museum 2 -->
+    <url>
+        <loc>https://www.example.com/museum2.html</loc>
+        <lastmod>2024-01-15</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/museum2.html"/>
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80</image:loc>
+            <image:title>ArtScience Museum Singapore</image:title>
+        </image:image>
+    </url>
+    
+    <!-- Museum 3 -->
+    <url>
+        <loc>https://www.example.com/museum3.html</loc>
+        <lastmod>2024-01-15</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/museum3.html"/>
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80</image:loc>
+            <image:title>Asian Civilisations Museum Singapore</image:title>
+        </image:image>
+    </url>
+    
+    <!-- About Page -->
+    <url>
+        <loc>https://www.example.com/about.html</loc>
+        <lastmod>2024-01-15</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/about.html"/>
+    </url>
+    
+    <!-- Contact Page -->
+    <url>
+        <loc>https://www.example.com/contact.html</loc>
+        <lastmod>2024-01-15</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/contact.html"/>
+    </url>
+    
+    <!-- History/My Story Page -->
+    <url>
+        <loc>https://www.example.com/history.html</loc>
+        <lastmod>2024-01-15</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/history.html"/>
+    </url>
+    
+</urlset>
+
+
